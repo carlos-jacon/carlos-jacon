@@ -1,23 +1,23 @@
 # Carlos Jacon
 
-Senior / Head of Engineering, 18+ anos em tech, 7+ anos liderando times e líderes
+**Engineering Leader | Platform, SRE & Core Systems**
 
-Platform Engineering - SRE - Distributed Systems - High-volume Transactional Fintech - Applied AI
+18+ years in technology · 7+ years leading teams and engineering leaders  
+São Paulo, Brazil · Working across the Americas
 
----
+I lead engineering organizations in complex, high-volume environments, connecting software engineering, cloud operations, product strategy, and business outcomes.
 
-Engineering leader with a track record of turning high-entropy environments into predictable, scalable, and healthy organizations. I work as the bridge between software engineering, cloud operations, and executive leadership, aligning technology to business outcomes through data.
+## Selected Impact
 
-📘 Author of "Ilhas de Sanidade" (2026), a diagnosis of an engineering culture that moves without going anywhere. Introduces original concepts such as Island of Sanity, AI Theater, and architectural insubordination.
+- Reduced critical API latency from 5+ minutes to under 1 second, enabling 10x throughput.
+- Reduced monthly cloud spend from US$90k to US$29k while improving platform reliability and engineering autonomy.
+- Shifted engineering capacity from 85% reactive work to 80% focused on platform and product evolution.
+- Supported 4x business growth and the first Black Friday with 100% availability at ClickBus.
 
-🛠️ Builder of [CareersForge](https://careersforge.app), a GenAI-powered career optimization SaaS (Next.js, React, TypeScript, Supabase, Gemini), where I applied engineering rigor to a traditionally artisanal domain.
+## Building and Writing
 
-🤝 Volunteer in tech career transition, supporting professionals across the technical and psychological sides of the journey, reducing information asymmetry in the market.
+🛠️ **CareersForge** — A GenAI-powered career platform I built from product discovery and architecture through production operations.
 
----
+📘 **Ilhas de Sanidade** — A book about engineering leadership, organizational dysfunction, sustainable delivery, and the systems behind technical performance.
 
-### Let's connect
-
-- 🔗 [LinkedIn](https://www.linkedin.com/in/carlos-jacon/)
-- 🌐 [CareersForge](https://careersforge.app)
-- ✉️ carlosjacon+github [at] gmail [dot] com
+🤝 I mentor technology professionals navigating career transitions, combining practical engineering thinking with the human side of the journey.
